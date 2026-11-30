@@ -8,6 +8,8 @@ ClawForge is a local terminal application for observing network activity, invest
 
 It includes a native copilot, local human approvals, provider-agnostic model routing, telemetry, offline evaluation gates, and an optional localhost MCP server for compatible clients.
 
+- Implemented Dream RSI paper from Google [paper](https://arxiv.org/abs/2609.14858) as a skill.
+
 ## What it does
 
 - Observe processes, connections, listeners, evidence, and threat intelligence.
@@ -143,6 +145,8 @@ The optional MCP server remains localhost-only and bearer-authenticated. It supp
 - `scripts/` — local launcher and optional service scripts.
 
 
+## Architechture
 - <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/c290f819-1940-42ab-b852-4df1ad723d13" />
 
+### Conclusion
 ClawForge is a self-contained security harness: the terminal owns the copilot, approvals, settings, and routing; ClawNet provides the deterministic security controls underneath.
