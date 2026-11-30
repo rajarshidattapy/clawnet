@@ -142,4 +142,7 @@ The optional MCP server remains localhost-only and bearer-authenticated. It supp
 - `tests/` — deterministic policy, guardrail, LLM, RBAC, telemetry, and quality tests.
 - `scripts/` — local launcher and optional service scripts.
 
+
+- <img width="1536" height="1024" alt="image" src="https://github.com/user-attachments/assets/c290f819-1940-42ab-b852-4df1ad723d13" />
+
 ClawForge is a self-contained security harness: the terminal owns the copilot, approvals, settings, and routing; ClawNet provides the deterministic security controls underneath.
